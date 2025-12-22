@@ -19,3 +19,5 @@ This project focuses on building an interactive Excel dashboard to analyze retai
 **Tools Used**
 - Microsoft Excel – Pivot Tables, Charts, Slicers, Conditional Formatting
 - GitHub – Documentation
+
+For more details : https://www.canva.com/design/DAG6RVlfKOc/_KRnGDsMuay3CKPmOSsp_g/edit?utm_content=DAG6RVlfKOc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
